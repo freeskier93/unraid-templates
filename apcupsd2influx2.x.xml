@@ -13,7 +13,7 @@
   <Category>HomeAutomation: Tools:</Category>
   <WebUI/>
   <TemplateURL>https://github.com/freeskier93/unraid-templates/blob/main/apcupsd2influx2.x.xml</TemplateURL>
-  <Icon>https://img.icons8.com/office/40/database-export.png</Icon>
+  <Icon>https://raw.githubusercontent.com/freeskier93/unraid-templates/main/images/apcupsd2influx2.x-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
